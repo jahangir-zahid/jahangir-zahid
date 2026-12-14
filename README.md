@@ -128,42 +128,6 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 
 ---
 
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Contribution Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: jahangir-zahid
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  ---
-> **Setup note:** The contribution snake needs a GitHub Actions workflow in your profile repository. Replace both username placeholders above with your GitHub username, then add the workflow that generates `github-contribution-grid-snake.svg` to the repository's `output` branch. The snake image will appear after the workflow runs successfully.
-
----
-
 ## `06` / Currently Working On
 
 - 🔄 Deepening my knowledge of **Data Pipelines & ETL workflows**.
