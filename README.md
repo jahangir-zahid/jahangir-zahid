@@ -175,7 +175,3 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
   <sub>Designed with curiosity, powered by data, and driven by continuous learning.</sub>
 </p>
 '''
-
-output_path = "/mnt/data/README.md"
-pypandoc.convert_text(readme, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
-print(f"Created: {output_path}")
