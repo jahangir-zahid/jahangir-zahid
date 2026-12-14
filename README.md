@@ -101,27 +101,32 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 
 ---
 
+---
+
 ## `05` / GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jahangir-zahid&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&include_all_commits=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jahangir-zahid&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" height="170" alt="Top Languages" />
+  <img src="https://gitshine.com/api?username=jahangir-zahid&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14" height="170" alt="GitHub Statistics" />
+  <img src="https://gitshine.com/api/top-langs/?username=jahangir-zahid&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jahangir-zahid&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=jahangir-zahid&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" alt="GitHub Contribution Streak" />
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jahangir-zahid&bg_color=0D1117&color=39FF14&line=39FF14&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub Contribution Activity" />
+  <img src="https://gitshine.com/graph?username=jahangir-zahid&bg_color=0D1117&color=39FF14&line=39FF14&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub Contribution Activity" />
 </p>
 
 ### Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jahangir-zahid/jahangir-zahid/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jahangir-zahid/jahangir-zahid/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/jahangir-zahid/jahangir-zahid/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake">
+  </picture>
 </p>
 
 ---
