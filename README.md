@@ -101,27 +101,65 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 
 ---
 
+---
+
 ## `05` / GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jahangir-zahid&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&include_all_commits=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jahangir-zahid&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=jahangir-zahid&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" alt="GitHub Streak" />
 </p>
 
+### Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=39FF14&line=39FF14&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" width="98%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jahangir-zahid&bg_color=0D1117&color=39FF14&line=39FF14&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub Contribution Activity" />
 </p>
 
 ### Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/jahangir-zahid/jahangir-zahid/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake" />
 </p>
 
+---
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Contribution Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: jahangir-zahid
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publish to Output Branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  ---
 > **Setup note:** The contribution snake needs a GitHub Actions workflow in your profile repository. Replace both username placeholders above with your GitHub username, then add the workflow that generates `github-contribution-grid-snake.svg` to the repository's `output` branch. The snake image will appear after the workflow runs successfully.
 
 ---
