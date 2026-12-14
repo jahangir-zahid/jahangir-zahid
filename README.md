@@ -99,10 +99,6 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 
 ---
 
----
-
----
-
 ## `05` / GitHub Analytics
 
 <p align="center">
@@ -152,19 +148,31 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 
 ## `08` / Let's Connect
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/" target="_blank">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="42" height="42" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:jahangir.ali.corp@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="42" height="42" alt="Email" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/jahangir-zahid" target="_blank">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      </a>
+      <br/>
+      <sub>Professional Network</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="mailto:jahangir.ali.corp@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      </a>
+      <br/>
+      <sub>Send Me an Email</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/jahangir-zahid">
+        <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+      <br/>
+      <sub>Explore My Projects</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -172,16 +180,10 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
   <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer" width="90%" alt="" />
 </p>
 
-<br/>
-
 <h3 align="center">
   <i>"Data is the foundation. Intelligence is the destination." ⚡</i>
 </h3>
 
 <p align="center">
   <sub>Designed with curiosity • Powered by data • Driven by continuous learning</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NEVER%20STOP-LEARNING-0D1117?style=flat-square&labelColor=0D1117&color=39FF14" alt="Never stop learning" />
 </p>
