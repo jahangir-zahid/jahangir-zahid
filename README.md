@@ -150,30 +150,32 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 
 ---
 
----
-
 ## `08` / Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/badge/LINKEDIN-39FF14?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/" target="_blank">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="42" height="42" alt="LinkedIn" />
   </a>
-  &nbsp;
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-39FF14?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:jahangir.ali.corp@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="42" height="42" alt="Email" />
   </a>
-  &nbsp;
-  <a href="https://github.com/jahangir-zahid">
-    <img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/jahangir-zahid" target="_blank">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub" />
   </a>
 </p>
+
+<br/>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer&width=100%" width="100%" height="2" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer" width="90%" alt="" />
 </p>
 
+<br/>
+
 <h3 align="center">
-  <i>“Data is the foundation. Intelligence is the destination.” ⚡</i>
+  <i>"Data is the foundation. Intelligence is the destination." ⚡</i>
 </h3>
 
 <p align="center">
@@ -181,5 +183,5 @@ Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learni
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20WITH-CURIOSITY-0D1117?style=flat-square&labelColor=0D1117" alt="Built with curiosity" />
+  <img src="https://img.shields.io/badge/NEVER%20STOP-LEARNING-0D1117?style=flat-square&labelColor=0D1117&color=39FF14" alt="Never stop learning" />
 </p>
