@@ -22,37 +22,15 @@ readme = r'''<p align="center">
 
 ## `01` / About Me
 
-```python
-class JahangirAli:
-    def __init__(self):
-        self.name = "Jahangir Ali"
-        self.role = ["Data Science Enthusiast", "Aspiring ML Engineer"]
-        self.field = "Data Engineering & Science"
-        self.college = (
-            "Nawab Shah Alam Khan College of Engineering "
-            "& Technology"
-        )
-        self.academic_stage = "3rd Year | 5th Semester"
-        self.passion = "Transforming raw data into meaningful insights"
-        self.current_focus = [
-            "Python & SQL",
-            "Machine Learning",
-            "Data Pipelines & ETL",
-            "Real-world data projects"
-        ]
-        self.fun_fact = "I talk to databases more than people 😄"
+Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learning Engineer.
 
-    def goal(self):
-        return "Turn data into intelligence. Keep learning. Keep building."
+🎓 Currently pursuing Data Engineering & Science at Nawab Shah Alam Khan College of Engineering & Technology.
 
+🧠 Passionate about Machine Learning, Data Science, and transforming raw data into meaningful insights.
 
-me = JahangirAli()
-```
+🌱 Currently learning Python, SQL, Machine Learning, and Data Pipelines.
 
-- 🎓 Studying **Data Engineering & Science** at Nawab Shah Alam Khan College of Engineering & Technology.
-- 🧠 Working toward a career in **Machine Learning Engineering**, building on my Data Science foundations.
-- 📊 Interested in finding patterns in data and translating them into meaningful insights.
-- 🌱 Always learning, experimenting, and building with real-world datasets.
+🎯 My goal is to build intelligent solutions that solve real-world problems.
 
 ---
 
