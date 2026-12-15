@@ -20,15 +20,64 @@
 
 ## `01` / About Me
 
-Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learning Engineer.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&lines=Initializing+Developer+Profile...;Data+Science+Enthusiast;Aspiring+Machine+Learning+Engineer;Turning+Data+into+Intelligence+%E2%9A%A1" alt="Animated Profile Introduction" />
+</p>
 
-Currently pursuing Data Engineering & Science at Nawab Shah Alam Khan College of Engineering & Technology.
-
-Passionate about Machine Learning, Data Science, and transforming raw data into meaningful insights.
-
-Currently learning Python, SQL, Machine Learning, and Data Pipelines.
-
-My goal is to build intelligent solutions that solve real-world problems.
+<table width="100%">
+  <tr>
+    <td colspan="2" align="center">
+      <h3>🧠 JAHANGIR ALI</h3>
+      <strong>DATA SCIENCE ENTHUSIAST | ASPIRING ML ENGINEER</strong>
+      <br/>
+      <br/>
+      <img src="https://img.shields.io/badge/PROFILE-ACTIVE-39FF14?style=flat-square&labelColor=0D1117" alt="Profile Active" />
+      <img src="https://img.shields.io/badge/STATUS-LEARNING-0B3D22?style=flat-square&labelColor=0D1117" alt="Learning" />
+    </td>
+  </tr>
+  <tr>
+    <td width="35%"><strong>🎓 College</strong></td>
+    <td>Nawab Shah Alam Khan College of Engineering & Technology</td>
+  </tr>
+  <tr>
+    <td><strong>📚 Academic Stage</strong></td>
+    <td>3rd Year | 5th Semester</td>
+  </tr>
+  <tr>
+    <td><strong>💻 Field</strong></td>
+    <td>Data Engineering & Science</td>
+  </tr>
+  <tr>
+    <td><strong>🎯 Career Goal</strong></td>
+    <td>Machine Learning Engineer</td>
+  </tr>
+  <tr>
+    <td><strong>❤️ Passion</strong></td>
+    <td>Transforming raw data into meaningful insights</td>
+  </tr>
+  <tr>
+    <td><strong>⚡ Currently Learning</strong></td>
+    <td>Python • SQL • Machine Learning • Data Pipelines</td>
+  </tr>
+  <tr>
+    <td><strong>🚀 Mission</strong></td>
+    <td>Building intelligent solutions that solve real-world problems</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <br/>
+      <strong>⚡ CURRENT MISSION</strong>
+      <br/>
+      <br/>
+      <img src="https://img.shields.io/badge/LEARN-39FF14?style=for-the-badge&labelColor=0D1117" />
+      <img src="https://img.shields.io/badge/BUILD-0B3D22?style=for-the-badge&labelColor=0D1117" />
+      <img src="https://img.shields.io/badge/INNOVATE-39FF14?style=for-the-badge&labelColor=0D1117" />
+      <br/>
+      <br/>
+      <i>"Turning data into intelligence, one project at a time."</i>
+    </td>
+  </tr>
+</table>
 
 ---
 
