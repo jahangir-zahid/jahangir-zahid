@@ -19,22 +19,6 @@
 
 ---
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=800&lines=Hey+there!+I'm+Jahangir+Ali+%F0%9F%91%8B;Aspiring+Machine+Learning+Engineer+%F0%9F%A7%A0;Data+Science+Enthusiast+%F0%9F%93%8A;Turning+Data+into+Intelligence+%E2%9A%A1" alt="Typing introduction" />
-</h1>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=39FF14&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-Opportunities-39FF14?style=for-the-badge&labelColor=0D1117&logo=handshake&logoColor=39FF14" alt="Open to opportunities" />
-  <img src="https://img.shields.io/badge/FOCUS-Data%20Science%20%26%20ML-0B3D22?style=for-the-badge&labelColor=0D1117&logo=brain&logoColor=39FF14" alt="Current focus" />
-</p>
-
-<p align="center">
-  <i>Building a strong foundation in data, discovering patterns, and learning to turn them into intelligent solutions.</i>
-</p>
-
----
-
 ## `01` / About Me
 
 Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learning Engineer.
