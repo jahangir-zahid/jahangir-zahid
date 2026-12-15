@@ -20,17 +20,6 @@
 
 ## `01` / About Me
 
-<p align="center">
-  <strong>DATA SCIENCE ENTHUSIAST</strong>
-  <br/>
-  <sub>ASPIRING MACHINE LEARNING ENGINEER</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PROFILE-ACTIVE-39FF14?style=flat-square&labelColor=171426"/>
-  <img src="https://img.shields.io/badge/MODE-LEARNING-B69AFF?style=flat-square&labelColor=171426"/>
-</p>
-
 ### ◈ Developer Dashboard
 
 | 🧠 PROFILE INFORMATION | DETAILS |
