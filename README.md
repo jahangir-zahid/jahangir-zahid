@@ -30,6 +30,8 @@ Currently learning Python, SQL, Machine Learning, and Data Pipelines.
 
 My goal is to build intelligent solutions that solve real-world problems.
 
+--
+
 ## `02` / Education
 
 | Institution | Program / Level | Score / Status | Location | Academic Details |
