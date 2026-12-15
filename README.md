@@ -20,10 +20,6 @@
 
 ## `01` / About Me
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Initializing+Neural+Profile...;Data+Science+Enthusiast;Aspiring+Machine+Learning+Engineer;Turning+Data+into+Intelligence" alt="Profile Animation"/>
-</p>
-
 <table width="100%">
 <tr>
 <td align="center">
