@@ -21,115 +21,59 @@
 ## `01` / About Me
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=B69AFF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Jahangir+Ali+%F0%9F%91%8B;Data+Science+Enthusiast+%F0%9F%A7%A0;Aspiring+Machine+Learning+Engineer;Turning+Data+into+Intelligence+%E2%9A%A1" alt="Animated Introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B69AFF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Jahangir+Ali+%F0%9F%91%8B;Data+Science+Enthusiast;Aspiring+Machine+Learning+Engineer;Turning+Data+into+Intelligence+%E2%9A%A1" alt="Introduction"/>
 </p>
 
-<table width="100%" align="center">
-  <tr>
-    <td align="center">
+<p align="center">
+  <strong>DATA SCIENCE ENTHUSIAST</strong>
+  <br/>
+  <sub>ASPIRING MACHINE LEARNING ENGINEER</sub>
+</p>
 
-      <img src="https://img.shields.io/badge/◈_DEVELOPER_PROFILE-0D0B18?style=for-the-badge&labelColor=0D0B18" alt="Developer Profile"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/PROFILE-ACTIVE-39FF14?style=flat-square&labelColor=171426"/>
+  <img src="https://img.shields.io/badge/MODE-LEARNING-B69AFF?style=flat-square&labelColor=171426"/>
+</p>
 
-      <br/><br/>
+### ◈ Developer Dashboard
 
-      <h1>JAHANGIR ALI</h1>
+| 🧠 PROFILE INFORMATION | DETAILS |
+|:---|:---|
+| 👨‍💻 Name | **Jahangir Ali** |
+| 🎓 Academic Stage | 3rd Year / 5th Semester |
+| 💻 Field | Data Engineering & Science |
+| 🎯 Career Goal | Aspiring Machine Learning Engineer |
+| ❤️ Passion | Transforming raw data into meaningful insights |
+| ⚡ Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
+| 🚀 Mission | Building intelligent solutions that solve real-world problems |
 
-      <strong>DATA SCIENCE ENTHUSIAST</strong>
-      <br/>
-      <sub>ASPIRING MACHINE LEARNING ENGINEER</sub>
+### 🎓 Education
 
-      <br/><br/>
+| INSTITUTION | PROGRAM | STATUS |
+|:---|:---|:---|
+| Nawab Shah Alam Khan College of Engineering & Technology | B.E / B.Tech — Data Engineering & Science | Pursuing |
 
-      <img src="https://img.shields.io/badge/PROFILE-ONLINE-39FF14?style=flat-square&labelColor=171426" alt="Online"/>
-      <img src="https://img.shields.io/badge/MODE-LEARNING-B69AFF?style=flat-square&labelColor=171426" alt="Learning"/>
+📍 Azampura, Hyderabad
 
-    </td>
-  </tr>
-</table>
+### ⚡ Current Learning Environment
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-39FF14?style=for-the-badge&logo=python&logoColor=white&labelColor=171426"/>
+  <img src="https://img.shields.io/badge/SQL-B69AFF?style=for-the-badge&logo=mysql&logoColor=white&labelColor=171426"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Machine_Learning-B69AFF?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=171426"/>
+  <img src="https://img.shields.io/badge/Data_Pipelines-39FF14?style=for-the-badge&logo=databricks&logoColor=white&labelColor=171426"/>
+</p>
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <br/>
-      <img src="https://img.shields.io/badge/01-ACADEMIC-B69AFF?style=flat-square&labelColor=171426" alt="Academic"/>
-      <h2>03 / 05</h2>
-      <sub>3rd Year • 5th Semester</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%">
-      <br/>
-      <img src="https://img.shields.io/badge/02-CAREER_GOAL-39FF14?style=flat-square&labelColor=171426" alt="Career"/>
-      <h3>Machine Learning Engineer</h3>
-      <sub>Aspiring Professional</sub>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <br/>
-      <img src="https://img.shields.io/badge/03-FIELD-B69AFF?style=flat-square&labelColor=171426" alt="Field"/>
-      <h3>Data Engineering & Science</h3>
-      <sub>Academic Specialization</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%">
-      <br/>
-      <img src="https://img.shields.io/badge/04-PASSION-39FF14?style=flat-square&labelColor=171426" alt="Passion"/>
-      <h3>Data Intelligence</h3>
-      <sub>Transforming Raw Data into Meaningful Insights</sub>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+### 🎯 My Mission
 
-<br/>
-
-<table width="100%">
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/EDUCATION-INSTITUTION-B69AFF?style=for-the-badge&labelColor=171426" alt="Education"/>
-      <br/><br/>
-      <h3>Nawab Shah Alam Khan College of Engineering & Technology</h3>
-      <sub>B.E / B.Tech — Data Engineering & Science</sub>
-      <br/>
-      <sub>Azampura, Hyderabad • Currently Pursuing</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table width="100%">
-  <tr>
-    <td align="center">
-      <h3>◈ CURRENT LEARNING ENVIRONMENT</h3>
-      <sub>EXPLORING • DEVELOPING • IMPROVING</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/PYTHON-39FF14?style=for-the-badge&logo=python&logoColor=white&labelColor=171426" alt="Python"/>
-      <img src="https://img.shields.io/badge/SQL-B69AFF?style=for-the-badge&logo=mysql&logoColor=white&labelColor=171426" alt="SQL"/>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/MACHINE_LEARNING-B69AFF?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=171426" alt="Machine Learning"/>
-      <img src="https://img.shields.io/badge/DATA_PIPELINES-39FF14?style=for-the-badge&logo=apacheairflow&logoColor=white&labelColor=171426" alt="Data Pipelines"/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table width="100%">
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/05-MY_MISSION-B69AFF?style=for-the-badge&labelColor=171426" alt="Mission"/>
-      <br/><br/>
-      <h2>LEARN. BUILD. INNOVATE.</h2>
-      <sub>Building intelligent solutions that solve real-world problems.</sub>
-      <br/><br/>
-      <strong> "Turning Data into Intelligence, One Project at a Time." ⚡ </strong>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <strong>LEARN → BUILD → INNOVATE</strong>
+  <br/><br/>
+  Building intelligent solutions that solve real-world problems.
+  <br/><br/>
+  <em>"Turning Data into Intelligence, One Project at a Time." ⚡</em>
+</p>
 
 ---
 
