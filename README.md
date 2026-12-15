@@ -20,66 +20,110 @@
 
 ## `01` / About Me
 
-<h2 align="center">JAHANGIR ALI</h2>
 <p align="center">
-  <strong>DATA SCIENCE | MACHINE LEARNING</strong>
-  <br/>
-  <sub>Aspiring Machine Learning Engineer</sub>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Initializing+Neural+Profile...;Data+Science+Enthusiast;Aspiring+Machine+Learning+Engineer;Turning+Data+into+Intelligence" alt="Profile Animation"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/●-ACTIVE-39FF14?style=flat-square&labelColor=0D1117" alt="Active"/>
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-0B3D22?style=flat-square&labelColor=0D1117" alt="Learning"/>
-</p>
+<table width="100%">
+<tr>
+<td align="center">
 
-<br/>
+### 🧠 JAHANGIR ALI
 
-<table align="center" width="90%">
-  <tr>
-    <td align="center" width="50%">
-      <h3>🎓 EDUCATION</h3>
-      <strong>3rd Year | 5th Semester</strong>
-    </td>
-    <td align="center" width="50%">
-      <h3>🧠 CAREER GOAL</h3>
-      <strong>Machine Learning Engineer</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>💻 FIELD</h3>
-      <strong>Data Engineering & Science</strong>
-    </td>
-    <td align="center">
-      <h3>⚡ CURRENT FOCUS</h3>
-      <strong>Python • SQL • ML</strong>
-    </td>
-  </tr>
+**ASPIRING MACHINE LEARNING ENGINEER**
+
+<sub>DATA SCIENCE • DATA ENGINEERING</sub>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-39FF14?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/MODE-LEARNING-0B3D22?style=flat-square&labelColor=0D1117"/>
+
+</td>
+</tr>
 </table>
 
-<br/>
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+**01 / EDUCATION**
+
+# 03
+
+<sub>YEAR • 5TH SEMESTER</sub>
+
+</td>
+<td width="50%" align="center">
+
+**02 / CAREER TARGET**
+
+# 🧠 ML Engineer
+
+<sub>ASPIRING PROFESSIONAL</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+**INSTITUTION**
+
+Nawab Shah Alam Khan College of Engineering & Technology
+
+<sub>B.E / B.Tech — Data Engineering & Science • Azampura, Hyderabad</sub>
+
+</td>
+</tr>
+</table>
+
+### `03` / Active Learning Modules
+
+<table width="100%">
+<tr>
+<td>🐍 **Python**</td>
+<td align="right"><img src="https://img.shields.io/badge/ACTIVE-39FF14?style=flat-square&labelColor=0D1117"/></td>
+</tr>
+<tr>
+<td>🗄️ **SQL**</td>
+<td align="right"><img src="https://img.shields.io/badge/ACTIVE-39FF14?style=flat-square&labelColor=0D1117"/></td>
+</tr>
+<tr>
+<td>🧠 **Machine Learning**</td>
+<td align="right"><img src="https://img.shields.io/badge/LEARNING-0B3D22?style=flat-square&labelColor=0D1117"/></td>
+</tr>
+<tr>
+<td>⚙️ **Data Pipelines & ETL**</td>
+<td align="right"><img src="https://img.shields.io/badge/EXPLORING-0B3D22?style=flat-square&labelColor=0D1117"/></td>
+</tr>
+</table>
+
+### `04` / Developer Profile
+
+<table width="100%">
+<tr>
+<td align="center" width="50%">
+
+**PASSION**
+
+Transforming raw data into meaningful insights.
+
+</td>
+<td align="center" width="50%">
+
+**MISSION**
+
+Building intelligent solutions that solve real-world problems.
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <strong>🏛️ COLLEGE</strong>
-  <br/>
-  Nawab Shah Alam Khan College of Engineering & Technology
-  <br/>
-  <sub>Azampura, Hyderabad</sub>
+  <img src="https://img.shields.io/badge/01-LEARN-39FF14?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/02-BUILD-0B3D22?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/03-INNOVATE-39FF14?style=for-the-badge&labelColor=0D1117"/>
 </p>
 
 <p align="center">
-  <strong>❤️ PASSION</strong>
-  <br/>
-  Transforming raw data into meaningful insights.
-</p>
-
-<p align="center">
-  <strong>🚀 CURRENT MISSION</strong>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/LEARN-39FF14?style=for-the-badge&labelColor=0D1117" alt="Learn"/>
-  <img src="https://img.shields.io/badge/BUILD-0B3D22?style=for-the-badge&labelColor=0D1117" alt="Build"/>
-  <img src="https://img.shields.io/badge/INNOVATE-39FF14?style=for-the-badge&labelColor=0D1117" alt="Innovate"/>
-  <br/><br/>
   <i>"Turning data into intelligence, one project at a time." ⚡</i>
 </p>
 
