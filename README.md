@@ -1,9 +1,5 @@
 <p align="center">
-  <img
-    src="assets/neural-server-banner.png"
-    width="100%"
-    alt="Jahangir Ali - Data Science and Machine Learning"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=venom...
 </p>
 
 <h1 align="center">
