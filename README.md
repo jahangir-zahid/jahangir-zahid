@@ -32,34 +32,6 @@
 | ⚡ Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
 | 🚀 Mission | Building intelligent solutions that solve real-world problems |
 
-### 🎓 Education
-
-| INSTITUTION | PROGRAM | STATUS |
-|:---|:---|:---|
-| Nawab Shah Alam Khan College of Engineering & Technology | B.E / B.Tech — Data Engineering & Science | Pursuing |
-
-📍 Azampura, Hyderabad
-
-### ⚡ Current Learning Environment
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-39FF14?style=for-the-badge&logo=python&logoColor=white&labelColor=171426"/>
-  <img src="https://img.shields.io/badge/SQL-B69AFF?style=for-the-badge&logo=mysql&logoColor=white&labelColor=171426"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Machine_Learning-B69AFF?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=171426"/>
-  <img src="https://img.shields.io/badge/Data_Pipelines-39FF14?style=for-the-badge&logo=databricks&logoColor=white&labelColor=171426"/>
-</p>
-
-### 🎯 My Mission
-
-<p align="center">
-  <strong>LEARN → BUILD → INNOVATE</strong>
-  <br/><br/>
-  Building intelligent solutions that solve real-world problems.
-  <br/><br/>
-  <em>"Turning Data into Intelligence, One Project at a Time." ⚡</em>
-</p>
-
 ---
 
 ## `02` / Education
