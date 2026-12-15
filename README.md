@@ -1,4 +1,3 @@
-
 <h1 align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:07110B,50:0B3D22,100:39FF14&text=JAHANGIR%20ALI&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING&descAlignY=65&descSize=15&stroke=39FF14&animation=twinkling" width="100%" alt="Jahangir Ali" />
 </h1>
@@ -23,15 +22,13 @@
 
 Hey! I'm **Jahangir Ali**, a Data Science enthusiast and aspiring Machine Learning Engineer.
 
-🎓 Currently pursuing Data Engineering & Science at Nawab Shah Alam Khan College of Engineering & Technology.
+Currently pursuing Data Engineering & Science at Nawab Shah Alam Khan College of Engineering & Technology.
 
-🧠 Passionate about Machine Learning, Data Science, and transforming raw data into meaningful insights.
+Passionate about Machine Learning, Data Science, and transforming raw data into meaningful insights.
 
-🌱 Currently learning Python, SQL, Machine Learning, and Data Pipelines.
+Currently learning Python, SQL, Machine Learning, and Data Pipelines.
 
-🎯 My goal is to build intelligent solutions that solve real-world problems.
-
----
+My goal is to build intelligent solutions that solve real-world problems.
 
 ## `02` / Education
 
