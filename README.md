@@ -75,21 +75,15 @@
 
 ## `04` / Tech Stack & Tools
 
-### Languages & Querying
-
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python and MySQL" />
 </p>
-
-### Data Visualization
 
 <p>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI" />
   <img src="https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
 </p>
-
-### Libraries & Developer Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
