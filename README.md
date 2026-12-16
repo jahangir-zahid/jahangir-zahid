@@ -18,16 +18,134 @@
 
 ---
 
-## `01` / About Me
-|Profile Info | Details |
-|:---|:---|
-|  Name | **Jahangir Ali** |
-|  Academic Stage | 3rd Year / 5th Semester |
-|  Field | Data Engineering & Science |
-|  Career Goal | Aspiring Machine Learning Engineer |
-|  Passion | Transforming raw data into meaningful insights |
-|  Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
-|  Mission | Building intelligent solutions that solve real-world problems |
+<!-- 01 / ABOUT ME - NEURAL PROFILE DASHBOARD -->
+
+<table width="100%" border="1" bordercolor="#39FF14"
+       cellpadding="15" cellspacing="0" bgcolor="#161B22">
+
+  <tr>
+    <td colspan="2">
+
+      <font color="#39FF14">
+        <b>● PROFILE://BUILDING</b>
+      </font>
+
+      <br/><br/>
+
+      <font color="#FFFFFF" size="6">
+        <b>JAHANGIR ALI</b>
+      </font>
+
+      <br/>
+
+      <font color="#39FF14">
+        DATA SCIENCE ENTHUSIAST | ASPIRING ML ENGINEER
+      </font>
+
+      <br/><br/>
+
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=39FF14&width=600&lines=Transforming+Raw+Data+into+Insights;Learning+Machine+Learning;Building+Intelligent+Solutions;Keep+Learning.+Keep+Building."
+           alt="Typing animation"/>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+
+      <font color="#39FF14"><b>01 // NAME</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">Jahangir Ali</font>
+
+      <br/><br/>
+
+      <font color="#39FF14"><b>02 // ACADEMIC STAGE</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">3rd Year / 5th Semester</font>
+
+      <br/><br/>
+
+      <font color="#39FF14"><b>03 // FIELD</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">Data Engineering & Science</font>
+
+      <br/><br/>
+
+      <font color="#39FF14"><b>04 // CAREER GOAL</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">Aspiring Machine Learning Engineer</font>
+
+    </td>
+
+    <td width="50%" valign="top">
+
+      <font color="#39FF14"><b>05 // PASSION</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">
+        Transforming raw data into meaningful insights
+      </font>
+
+      <br/><br/>
+
+      <font color="#39FF14"><b>06 // CURRENTLY LEARNING</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">
+        Python · SQL · Machine Learning · Data Pipelines
+      </font>
+
+      <br/><br/>
+
+      <font color="#39FF14"><b>07 // MISSION</b></font>
+      <br/><br/>
+      <font color="#FFFFFF">
+        Building intelligent solutions that solve real-world problems
+      </font>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" align="center">
+
+      <font color="#39FF14">
+        <b>MISSION://BUILDING_THE_FUTURE</b>
+      </font>
+
+      <br/><br/>
+
+      <font color="#FFFFFF" size="5">
+        <b>LEARN → BUILD → INNOVATE</b>
+      </font>
+
+      <br/><br/>
+
+      <font color="#C9D1D9">
+        Turning Data into Intelligence, One Project at a Time.
+      </font>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" align="center">
+
+      <font color="#39FF14">
+        ● PROFILE STATUS: ACTIVE
+      </font>
+
+      <br/>
+
+      <font color="#8B949E">
+        Always Learning · Always Building
+      </font>
+
+    </td>
+  </tr>
+
+</table>
+
+<!-- END ABOUT ME -->
+
 
 ---
 
