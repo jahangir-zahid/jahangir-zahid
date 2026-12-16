@@ -18,134 +18,92 @@
 
 ---
 
-<!-- 01 / ABOUT ME - NEURAL PROFILE DASHBOARD -->
+<div align="center">
 
-<table width="100%" border="1" bordercolor="#39FF14"
-       cellpadding="15" cellspacing="0" bgcolor="#161B22">
+<table width="100%" border="1" cellpadding="15" cellspacing="0">
+<tr>
+<td colspan="2" align="left">
 
-  <tr>
-    <td colspan="2">
+<p>
+<img src="https://img.shields.io/badge/●-PROFILE%3A%2F%2FBUILDING-39FF14?style=flat-square&labelColor=0D1117" alt="Profile Building"/>
+</p>
 
-      <font color="#39FF14">
-        <b>● PROFILE://BUILDING</b>
-      </font>
+<h2>JAHANGIR ALI</h2>
 
-      <br/><br/>
+<b>DATA SCIENCE ENTHUSIAST | ASPIRING ML ENGINEER</b>
 
-      <font color="#FFFFFF" size="6">
-        <b>JAHANGIR ALI</b>
-      </font>
+<br/><br/>
 
-      <br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=39FF14&center=false&vCenter=true&width=550&lines=Always+Learning;Always+Building;Turning+Data+into+Intelligence" alt="Typing animation"/>
 
-      <font color="#39FF14">
-        DATA SCIENCE ENTHUSIAST | ASPIRING ML ENGINEER
-      </font>
+</td>
+</tr>
 
-      <br/><br/>
+<tr>
+<td width="50%" valign="top">
 
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=39FF14&width=600&lines=Transforming+Raw+Data+into+Insights;Learning+Machine+Learning;Building+Intelligent+Solutions;Keep+Learning.+Keep+Building."
-           alt="Typing animation"/>
+<p><b>🟢 01 // NAME</b></p>
+Jahangir Ali
 
-    </td>
-  </tr>
+<hr/>
 
-  <tr>
-    <td width="50%" valign="top">
+<p><b>🟢 02 // ACADEMIC STAGE</b></p>
+3rd Year / 5th Semester
 
-      <font color="#39FF14"><b>01 // NAME</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">Jahangir Ali</font>
+<hr/>
 
-      <br/><br/>
+<p><b>🟢 03 // FIELD</b></p>
+Data Engineering & Science
 
-      <font color="#39FF14"><b>02 // ACADEMIC STAGE</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">3rd Year / 5th Semester</font>
+<hr/>
 
-      <br/><br/>
+<p><b>🟢 04 // CAREER GOAL</b></p>
+Aspiring Machine Learning Engineer
 
-      <font color="#39FF14"><b>03 // FIELD</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">Data Engineering & Science</font>
+</td>
 
-      <br/><br/>
+<td width="50%" valign="top">
 
-      <font color="#39FF14"><b>04 // CAREER GOAL</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">Aspiring Machine Learning Engineer</font>
+<p><b>🟢 05 // PASSION</b></p>
+Transforming raw data into meaningful insights
 
-    </td>
+<hr/>
 
-    <td width="50%" valign="top">
+<p><b>🟢 06 // CURRENTLY LEARNING</b></p>
+Python • SQL • Machine Learning • Data Pipelines
 
-      <font color="#39FF14"><b>05 // PASSION</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">
-        Transforming raw data into meaningful insights
-      </font>
+<hr/>
 
-      <br/><br/>
+<p><b>🟢 07 // MISSION</b></p>
+Building intelligent solutions that solve real-world problems
 
-      <font color="#39FF14"><b>06 // CURRENTLY LEARNING</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">
-        Python · SQL · Machine Learning · Data Pipelines
-      </font>
+</td>
+</tr>
 
-      <br/><br/>
+<tr>
+<td colspan="2" align="center">
 
-      <font color="#39FF14"><b>07 // MISSION</b></font>
-      <br/><br/>
-      <font color="#FFFFFF">
-        Building intelligent solutions that solve real-world problems
-      </font>
+<h3>MISSION://BUILDING_THE_FUTURE</h3>
 
-    </td>
-  </tr>
+<b>LEARN → BUILD → INNOVATE</b>
 
-  <tr>
-    <td colspan="2" align="center">
+<br/><br/>
 
-      <font color="#39FF14">
-        <b>MISSION://BUILDING_THE_FUTURE</b>
-      </font>
+<i>Turning Data into Intelligence, One Project at a Time. ⚡</i>
 
-      <br/><br/>
+<br/><br/>
 
-      <font color="#FFFFFF" size="5">
-        <b>LEARN → BUILD → INNOVATE</b>
-      </font>
+<img src="https://img.shields.io/badge/PROFILE%20STATUS-ACTIVE-39FF14?style=for-the-badge&labelColor=0D1117" alt="Profile Status"/>
 
-      <br/><br/>
+<br/><br/>
 
-      <font color="#C9D1D9">
-        Turning Data into Intelligence, One Project at a Time.
-      </font>
+<sub>Always Learning · Always Building</sub>
 
-    </td>
-  </tr>
-
-  <tr>
-    <td colspan="2" align="center">
-
-      <font color="#39FF14">
-        ● PROFILE STATUS: ACTIVE
-      </font>
-
-      <br/>
-
-      <font color="#8B949E">
-        Always Learning · Always Building
-      </font>
-
-    </td>
-  </tr>
-
+</td>
+</tr>
 </table>
 
-<!-- END ABOUT ME -->
-
+</div>
 
 ---
 
