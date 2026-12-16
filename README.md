@@ -19,7 +19,7 @@
 ---
 
 ## `01` / About Me
-
+|Profile Info | Details |
 |:---|:---|
 |  Name | **Jahangir Ali** |
 |  Academic Stage | 3rd Year / 5th Semester |
