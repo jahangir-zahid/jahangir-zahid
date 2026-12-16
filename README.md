@@ -20,7 +20,15 @@
 
 ## `01` / About Me
 
-I am Jahangir Ali, a 3rd-year, 5th-semester student specializing in Data Engineering and Science. I am passionate about transforming raw data into meaningful insights and building intelligent solutions that solve real-world problems. My career goal is to become a Machine Learning Engineer. I am currently learning Python, SQL, Machine Learning, and Data Pipelines while strengthening my technical skills through practical projects. I believe in continuous learning, experimenting with new technologies, and turning ideas into real-world solutions.
+|Profile Info | Details |
+|:---|:---|
+|  Name | **Jahangir Ali** |
+|  Academic Stage | 3rd Year / 5th Semester |
+|  Field | Data Engineering & Science |
+|  Career Goal | Aspiring Machine Learning Engineer |
+|  Passion | Transforming raw data into meaningful insights |
+|  Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
+|  Mission | Building intelligent solutions that solve real-world problems |
 
 ---
 
