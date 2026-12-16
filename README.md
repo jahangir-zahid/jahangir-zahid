@@ -18,23 +18,35 @@
 
 ---
 
+## `01` / About Me
+
 <div align="center">
 
-<table width="100%" border="1" cellpadding="15" cellspacing="0">
+<table width="100%" border="1" cellpadding="18" cellspacing="0">
 <tr>
-<td colspan="2" align="left">
+<td colspan="2">
 
-<p>
-<img src="https://img.shields.io/badge/●-PROFILE%3A%2F%2FBUILDING-39FF14?style=flat-square&labelColor=0D1117" alt="Profile Building"/>
+<table width="100%" border="0" cellpadding="4">
+<tr>
+<td align="left">
+<sub>🟢 PROFILE://BUILDING</sub>
+</td>
+<td align="right">
+<sub>DATA SCIENCE · MACHINE LEARNING</sub>
+</td>
+</tr>
+</table>
+
+<h1 align="left">JAHANGIR ALI</h1>
+
+<p align="left">
+<b>DATA SCIENCE ENTHUSIAST</b><br/>
+ASPIRING MACHINE LEARNING ENGINEER
 </p>
 
-<h2>JAHANGIR ALI</h2>
-
-<b>DATA SCIENCE ENTHUSIAST | ASPIRING ML ENGINEER</b>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=39FF14&center=false&vCenter=true&width=550&lines=Always+Learning;Always+Building;Turning+Data+into+Intelligence" alt="Typing animation"/>
+<p align="left">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=39FF14&width=550&lines=Always+Learning...;Always+Building...;Turning+Data+into+Intelligence..." alt="Typing animation"/>
+</p>
 
 </td>
 </tr>
@@ -42,40 +54,53 @@
 <tr>
 <td width="50%" valign="top">
 
-<p><b>🟢 01 // NAME</b></p>
-Jahangir Ali
+<sub>FOCUS</sub>
 
-<hr/>
+**Data Science · Machine Learning**
 
-<p><b>🟢 02 // ACADEMIC STAGE</b></p>
-3rd Year / 5th Semester
+<br/>
 
-<hr/>
+<sub>ACADEMIC STAGE</sub>
 
-<p><b>🟢 03 // FIELD</b></p>
-Data Engineering & Science
+**3rd Year · 5th Semester**
 
-<hr/>
+<br/>
 
-<p><b>🟢 04 // CAREER GOAL</b></p>
-Aspiring Machine Learning Engineer
+<sub>FIELD</sub>
+
+**Data Engineering & Science**
+
+<br/>
+
+<sub>CAREER GOAL</sub>
+
+**Machine Learning Engineer**
 
 </td>
 
 <td width="50%" valign="top">
 
-<p><b>🟢 05 // PASSION</b></p>
-Transforming raw data into meaningful insights
+<sub>PASSION</sub>
 
-<hr/>
+**Data Intelligence**
 
-<p><b>🟢 06 // CURRENTLY LEARNING</b></p>
-Python • SQL • Machine Learning • Data Pipelines
+<br/>
 
-<hr/>
+<sub>EXPLORING</sub>
 
-<p><b>🟢 07 // MISSION</b></p>
-Building intelligent solutions that solve real-world problems
+**Python · SQL · Machine Learning**
+
+<br/>
+
+<sub>BUILDING</sub>
+
+**Data Pipelines**
+
+<br/>
+
+<sub>MISSION</sub>
+
+**Intelligent Real-World Solutions**
 
 </td>
 </tr>
@@ -83,21 +108,11 @@ Building intelligent solutions that solve real-world problems
 <tr>
 <td colspan="2" align="center">
 
-<h3>MISSION://BUILDING_THE_FUTURE</h3>
+<sub>MISSION://BUILDING_THE_FUTURE</sub>
 
-<b>LEARN → BUILD → INNOVATE</b>
+<h3>LEARN → BUILD → INNOVATE</h3>
 
-<br/><br/>
-
-<i>Turning Data into Intelligence, One Project at a Time. ⚡</i>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PROFILE%20STATUS-ACTIVE-39FF14?style=for-the-badge&labelColor=0D1117" alt="Profile Status"/>
-
-<br/><br/>
-
-<sub>Always Learning · Always Building</sub>
+<i>Turning Data into Intelligence, One Project at a Time.</i>
 
 </td>
 </tr>
