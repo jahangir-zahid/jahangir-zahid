@@ -144,9 +144,6 @@
 
 ## `08` / Let's Connect
 
-
-<h2 align="center">08 / Let's Connect</h2>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="42" alt="LinkedIn"/>
