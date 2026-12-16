@@ -144,7 +144,35 @@
 
 ## 08 / Let's Connect
 
-\<table width="100%" border="0" cellpadding="18" cellspacing="10">   \<tr>     \<td align="center" width="33%">       \<a href="[https://www.linkedin.com/in/jahangir-ali-51b8a036b/](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)">         \<img src="[https://img.icons8.com/color/96/linkedin.png](https://img.icons8.com/color/96/linkedin.png)" width="48" alt="LinkedIn Logo"/>       \</a>       \<br/>\<br/>       \<strong>LinkedIn\</strong>       \<br/>       \<sub>Professional Network\</sub>       \<br/>\<br/>       \<a href="[https://www.linkedin.com/in/jahangir-ali-51b8a036b/](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)">Connect →\</a>     \</td>     \<td align="center" width="33%">       \<a href="mailto\:jahangir.ali.corp\@gmail.com">         \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="48" alt="Gmail"/>       \</a>       \<br/>\<br/>       \<strong>Email\</strong>       \<br/>       \<sub>Send Me an Email\</sub>       \<br/>\<br/>       \<a href="mailto\:jahangir.ali.corp\@gmail.com">Contact →\</a>     \</td>     \<td align="center" width="33%">       \<a href="[https://github.com/jahangir-zahid](https://github.com/jahangir-zahid)">         \<img src="[https://cdn.simpleicons.org/github/FFFFFF](https://cdn.simpleicons.org/github/FFFFFF)" width="48" alt="GitHub"/>       \</a>       \<br/>\<br/>       \<strong>GitHub\</strong>       \<br/>       \<sub>Explore My Projects\</sub>       \<br/>\<br/>       \<a href="[https://github.com/jahangir-zahid](https://github.com/jahangir-zahid)">Follow →\</a>     \</td>   \</tr> \</table>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
+    <img src="https://img.icons8.com/color/96/linkedin.png" width="45" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:jahangir.ali.corp@gmail.com">
+    <img src="https://img.icons8.com/color/96/gmail-new.png" width="45" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/jahangir-zahid">
+    <img src="https://img.icons8.com/ios-glyphs/90/ffffff/github.png" width="45" alt="GitHub"/>
+  </a>
+</p>
+
+<p align="center">
+  <strong>LinkedIn</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Email</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>GitHub</strong>
+</p>
+
+<p align="center">
+  <sub>Professional Network</sub>
+  &nbsp;&nbsp;&nbsp;
+  <sub>Send Me an Email</sub>
+  &nbsp;&nbsp;&nbsp;
+  <sub>Explore My Projects</sub>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer" width="90%" alt="" />
