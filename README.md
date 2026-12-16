@@ -144,56 +144,44 @@
 
 ## `08` / Let's Connect
 
-<table align="center" border="0" cellpadding="12" cellspacing="10">
-<tr>
 
-<td align="center" width="200">
-<table border="1" bordercolor="#39FF14" cellpadding="18">
-<tr>
-<td align="center" bgcolor="#0D1117">
-<a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/>
-</a>
-<br/><br/>
-<strong>LinkedIn</strong>
-<br/><br/>
-</td>
-</tr>
-</table>
-</td>
+<h2 align="center">08 / Let's Connect</h2>
 
-<td align="center" width="200">
-<table border="1" bordercolor="#39FF14" cellpadding="18">
-<tr>
-<td align="center" bgcolor="#0D1117">
-<a href="mailto:jahangir.ali.corp@gmail.com">
-<img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" alt="Gmail"/>
-</a>
-<br/><br/>
-<strong>Email</strong>
-<br/><br/>
-</td>
-</tr>
-</table>
-</td>
+<table align="center" border="1" cellpadding="15" cellspacing="0">
+  <tr>
+    <td align="center" width="200">
+      <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/>
+      </a>
+      <br/><br/>
+      <strong>LinkedIn</strong>
+      <br/><br/>
+      <sub>Professional Network</sub>
+    </td>
 
-<td align="center" width="200">
-<table border="1" bordercolor="#39FF14" cellpadding="18">
-<tr>
-<td align="center" bgcolor="#0D1117">
-<a href="https://github.com/jahangir-zahid">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="45" alt="GitHub"/>
-</a>
-<br/><br/>
-<strong>GitHub</strong>
-<br/><br/>
-</td>
-</tr>
-</table>
-</td>
+    <td align="center" width="200">
+      <a href="mailto:jahangir.ali.corp@gmail.com">
+        <img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" alt="Gmail"/>
+      </a>
+      <br/><br/>
+      <strong>Email</strong>
+      <br/><br/>
+      <sub>Send Me an Email</sub>
+    </td>
 
-</tr>
+    <td align="center" width="200">
+      <a href="https://github.com/jahangir-zahid">
+        <img src="https://cdn.simpleicons.org/github/FFFFFF" width="45" alt="GitHub"/>
+      </a>
+      <br/><br/>
+      <strong>GitHub</strong>
+      <br/><br/>
+      <sub>Explore My Projects</sub>
+    </td>
+  </tr>
 </table>
+
+<hr/>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer" width="90%" alt="" />
