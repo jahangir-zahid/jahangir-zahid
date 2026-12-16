@@ -174,9 +174,6 @@
   <sub>Explore My Projects</sub>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer" width="90%" alt="" />
-</p>
 
 <h3 align="center">
   <i>"Data is the foundation. Intelligence is the destination." ⚡</i>
