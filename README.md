@@ -29,7 +29,7 @@
 <table width="100%" border="0" cellpadding="4">
 <tr>
 <td align="left">
-<sub>🟢 PROFILE://BUILDING</sub>
+<sub>PROFILE://BUILDING</sub>
 </td>
 <td align="right">
 <sub>DATA SCIENCE · MACHINE LEARNING</sub>
@@ -42,10 +42,6 @@
 <p align="left">
 <b>DATA SCIENCE ENTHUSIAST</b><br/>
 ASPIRING MACHINE LEARNING ENGINEER
-</p>
-
-<p align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=39FF14&width=550&lines=Always+Learning...;Always+Building...;Turning+Data+into+Intelligence..." alt="Typing animation"/>
 </p>
 
 </td>
