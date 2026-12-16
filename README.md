@@ -20,17 +20,23 @@
 
 ## `01` / About Me
 
-
 <div align="center">
 
-<table width="65%" border="1" cellpadding="16" cellspacing="0">
+<table width="100%" border="1" cellpadding="18" cellspacing="0">
 
 <tr>
-<td align="left">
+<td colspan="2" align="left">
 
+<table width="100%" border="0" cellpadding="4">
+<tr>
+<td align="left">
 <sub>● ASPIRING</sub>
-<br/>
+</td>
+<td align="right">
 <sub>DATA SCIENCE · MACHINE LEARNING</sub>
+</td>
+</tr>
+</table>
 
 <h1>JAHANGIR ALI</h1>
 
@@ -42,77 +48,51 @@ ASPIRING MACHINE LEARNING ENGINEER
 </tr>
 
 <tr>
-<td align="left">
+<td width="50%" align="left" valign="top">
 
 <sub>01 / FOCUS</sub>
 <br/><br/>
 **Data Science · Machine Learning**
 
-</td>
-</tr>
-
-<tr>
-<td align="left">
+<br/><br/>
 
 <sub>02 / ACADEMIC STAGE</sub>
 <br/><br/>
 **3rd Year · 5th Semester**
 
-</td>
-</tr>
-
-<tr>
-<td align="left">
+<br/><br/>
 
 <sub>03 / FIELD</sub>
 <br/><br/>
 **Data Engineering & Science**
 
-</td>
-</tr>
-
-<tr>
-<td align="left">
+<br/><br/>
 
 <sub>04 / CAREER GOAL</sub>
 <br/><br/>
 **Machine Learning Engineer**
 
 </td>
-</tr>
 
-<tr>
-<td align="left">
+<td width="50%" align="left" valign="top">
 
 <sub>05 / PASSION</sub>
 <br/><br/>
 **Data Intelligence**
 
-</td>
-</tr>
-
-<tr>
-<td align="left">
+<br/><br/>
 
 <sub>06 / EXPLORING</sub>
 <br/><br/>
 **Python · SQL · Machine Learning**
 
-</td>
-</tr>
-
-<tr>
-<td align="left">
+<br/><br/>
 
 <sub>07 / BUILDING</sub>
 <br/><br/>
 **Data Pipelines**
 
-</td>
-</tr>
-
-<tr>
-<td align="left">
+<br/><br/>
 
 <sub>08 / MISSION</sub>
 <br/><br/>
@@ -122,17 +102,11 @@ ASPIRING MACHINE LEARNING ENGINEER
 </tr>
 
 <tr>
-<td align="center">
+<td colspan="2" align="center">
 
 <sub>MISSION://BUILDING_THE_FUTURE</sub>
 
-<h3>LEARN</h3>
-<h3>↓</h3>
-<h3>BUILD</h3>
-<h3>↓</h3>
-<h3>INNOVATE</h3>
-
-<br/>
+<h3>LEARN → BUILD → INNOVATE</h3>
 
 <i>Turning Data into Intelligence,<br/>
 One Project at a Time.</i>
