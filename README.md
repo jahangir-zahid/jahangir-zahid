@@ -22,15 +22,15 @@
 
 ### ◈ Developer Dashboard
 
-| 🧠 PROFILE INFORMATION | DETAILS |
+|  PROFILE INFORMATION | DETAILS |
 |:---|:---|
-| 👨‍💻 Name | **Jahangir Ali** |
-| 🎓 Academic Stage | 3rd Year / 5th Semester |
-| 💻 Field | Data Engineering & Science |
-| 🎯 Career Goal | Aspiring Machine Learning Engineer |
-| ❤️ Passion | Transforming raw data into meaningful insights |
-| ⚡ Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
-| 🚀 Mission | Building intelligent solutions that solve real-world problems |
+|  Name | **Jahangir Ali** |
+|  Academic Stage | 3rd Year / 5th Semester |
+|  Field | Data Engineering & Science |
+|  Career Goal | Aspiring Machine Learning Engineer |
+|  Passion | Transforming raw data into meaningful insights |
+|  Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
+|  Mission | Building intelligent solutions that solve real-world problems |
 
 ---
 
@@ -125,20 +125,20 @@
 
 ## `06` / Currently Working On
 
-- 🔄 Deepening my knowledge of **Data Pipelines & ETL workflows**.
-- 🧠 Exploring **Machine Learning** concepts and their real-world applications.
-- 🛠️ Building personal projects with **real-world datasets**.
-- 🐍 Improving my **Python** skills and strengthening my **SQL** knowledge.
-- 🎯 Building the skills needed to grow into a **Machine Learning Engineer**.
+-  Deepening my knowledge of **Data Pipelines & ETL workflows**.
+-  Exploring **Machine Learning** concepts and their real-world applications.
+-  Building personal projects with **real-world datasets**.
+-  Improving my **Python** skills and strengthening my **SQL** knowledge.
+-  Building the skills needed to grow into a **Machine Learning Engineer**.
 
 ---
 
 ## `07` / Things You Should Know About Me
 
-- 🎯 I enjoy finding patterns in data and turning them into useful insights.
-- 📖 I am always learning, currently exploring Python, advanced SQL, and Machine Learning.
-- 🤝 I am open to collaborating on data projects, open-source work, and internship opportunities.
-- 💬 Feel free to ask me about **Python, SQL, Power BI, Tableau, or Excel**.
+-  I enjoy finding patterns in data and turning them into useful insights.
+-  I am always learning, currently exploring Python, advanced SQL, and Machine Learning.
+-  I am open to collaborating on data projects, open-source work, and internship opportunities.
+-  Feel free to ask me about **Python, SQL, Power BI, Tableau, or Excel**.
 
 ---
 
@@ -176,7 +176,7 @@
 
 
 <h3 align="center">
-  <i>"Data is the foundation. Intelligence is the destination." ⚡</i>
+  <i>"Data is the foundation. Intelligence is the destination." </i>
 </h3>
 
 <p align="center">
