@@ -145,41 +145,39 @@
 ## `08` / Let's Connect
 
 
-## `08` / Let's Connect
+<h2 align="center">08 / Let's Connect</h2>
 
-<table align="center">
-  <tr>
-    <td align="center" width="180">
-      <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
-        <img src="https://img.icons8.com/color/96/linkedin.png" width="48" alt="LinkedIn"/>
-      </a>
-      <br/>
-      <strong>LinkedIn</strong>
-      <br/>
-      <sub>Professional Network</sub>
-    </td>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jahangir-ali-51b8a036b/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="42" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:jahangir.ali.corp@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="42" alt="Gmail"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/jahangir-zahid">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" alt="GitHub"/>
+  </a>
+</p>
 
-    <td align="center" width="180">
-      <a href="mailto:jahangir.ali.corp@gmail.com">
-        <img src="https://img.icons8.com/color/96/gmail-new.png" width="48" alt="Gmail"/>
-      </a>
-      <br/>
-      <strong>Email</strong>
-      <br/>
-      <sub>Send Me an Email</sub>
-    </td>
+<p align="center">
+  <strong>LinkedIn</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Email</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>GitHub</strong>
+</p>
 
-    <td align="center" width="180">
-      <a href="https://github.com/jahangir-zahid">
-        <img src="https://img.icons8.com/ios-glyphs/90/ffffff/github.png" width="48" alt="GitHub"/>
-      </a>
-      <br/>
-      <strong>GitHub</strong>
-      <br/>
-      <sub>Explore My Projects</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <sub>Professional Network</sub>
+  &nbsp;&nbsp;&nbsp;
+  <sub>Send Me an Email</sub>
+  &nbsp;&nbsp;&nbsp;
+  <sub>Explore My Projects</sub>
+</p>
+
+<hr/>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=39FF14&height=2&section=footer" width="90%" alt="" />
