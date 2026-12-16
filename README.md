@@ -29,7 +29,7 @@
 <table width="100%" border="0" cellpadding="4">
 <tr>
 <td align="left">
-<sub>PROFILE://BUILDING</sub>
+<sub>ASPIRING</sub>
 </td>
 <td align="right">
 <sub>DATA SCIENCE · MACHINE LEARNING</sub>
