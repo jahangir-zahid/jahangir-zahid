@@ -157,7 +157,6 @@
 <br/><br/>
 <strong>LinkedIn</strong>
 <br/><br/>
-<sub>Professional Network</sub>
 </td>
 </tr>
 </table>
@@ -173,7 +172,6 @@
 <br/><br/>
 <strong>Email</strong>
 <br/><br/>
-<sub>Send Me an Email</sub>
 </td>
 </tr>
 </table>
@@ -189,7 +187,6 @@
 <br/><br/>
 <strong>GitHub</strong>
 <br/><br/>
-<sub>Explore My Projects</sub>
 </td>
 </tr>
 </table>
