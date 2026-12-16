@@ -20,9 +20,6 @@
 
 ## `01` / About Me
 
-### ◈ Developer Dashboard
-
-|  PROFILE INFORMATION | DETAILS |
 |:---|:---|
 |  Name | **Jahangir Ali** |
 |  Academic Stage | 3rd Year / 5th Semester |
