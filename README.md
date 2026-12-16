@@ -1,6 +1,6 @@
-<h1 align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:07110B,50:0B3D22,100:39FF14&text=JAHANGIR%20ALI&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING&descAlignY=65&descSize=15&stroke=39FF14&animation=twinkling" width="100%" alt="Jahangir Ali"/>
-</h1>
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=800&lines=Hey+there!+I'm+Jahangir+Ali+%F0%9F%91%8B;Aspiring+Machine+Learning+Engineer+%F0%9F%A7%A0;Data+Science+Enthusiast+%F0%9F%93%8A;Turning+Data+into+Intelligence+%E2%9A%A1" alt="Typing introduction"/>
