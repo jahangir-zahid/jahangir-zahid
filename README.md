@@ -19,7 +19,7 @@
 ---
 
 <p align="center">
-  <img src="assets/jahangir-about-me.svg"
+  <img src="jahangir-about-me.svg"
        alt="About Jahangir Ali"
        width="880" />
 </p>
