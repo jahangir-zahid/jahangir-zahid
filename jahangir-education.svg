@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Education — Jahangir Ali</title>
+<desc id="desc">Education timeline showing Jahangir Ali's current engineering degree and completed intermediate and secondary education in Hyderabad.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1110"/><stop offset=".58" stop-color="#101817"/><stop offset="1" stop-color="#11101b"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39ff14"/><stop offset="1" stop-color="#a3ff7a"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b7d8c7" stroke-opacity=".05"/></pattern>
+ <style>
+ .sans{font-family:Inter,Segoe UI,Arial,sans-serif}.white{fill:#f3f7f4}.muted{fill:#9aa9a2}.label{font-size:13px;font-weight:700;letter-spacing:1.8px;fill:#8fa39a}.body{font-size:16px;fill:#c4d0c8}.school{font-size:20px;font-weight:700;fill:#f1f6f2}.detail{font-size:15px;fill:#b6c4bc}
+ </style>
+</defs>
+<rect x="8" y="8" width="1184" height="684" rx="26" fill="url(#bg)" stroke="#304139" stroke-width="2"/><rect x="9" y="9" width="1182" height="682" rx="25" fill="url(#grid)"/>
+<g class="sans">
+ <text x="58" y="65" class="label">02 / EDUCATION</text><rect x="58" y="88" width="46" height="4" rx="2" fill="url(#green)"/>
+ <text x="58" y="145" class="white" font-size="42" font-weight="800" letter-spacing=".5">ACADEMIC JOURNEY</text>
+ <text x="60" y="178" class="body">A foundation in engineering, data, and continuous learning.</text>
+ <text x="1140" y="65" text-anchor="end" class="label">HYDERABAD, INDIA</text>
+ <path d="M82 245V590" stroke="#42604b" stroke-width="2" stroke-dasharray="5 8"/>
+ <!-- Current degree -->
+ <circle cx="82" cy="260" r="13" fill="#39ff14"/><circle cx="82" cy="260" r="5" fill="#0b1110"/>
+ <rect x="115" y="215" width="1027" height="155" rx="16" fill="#151f1b" stroke="#3b6545" stroke-width="1.5"/>
+ <rect x="115" y="215" width="5" height="155" rx="2" fill="#39ff14"/>
+ <text x="145" y="248" class="label">CURRENT STUDIES  /  UNDERGRADUATE</text>
+ <text x="145" y="282" class="school">Nawab Shah Alam Khan College of Engineering &amp;</text>
+ <text x="145" y="307" class="school">Technology</text>
+ <text x="145" y="339" class="detail">B.E / B.Tech — Data Engineering &amp; Science  ·  3rd Year / 6th Semester</text>
+ <text x="1108" y="249" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.4" fill="#39ff14">PURSUING</text>
+ <text x="1108" y="346" text-anchor="end" class="detail">Azampura, Hyderabad</text>
+ <!-- Intermediate -->
+ <circle cx="82" cy="431" r="11" fill="#a78bfa"/><circle cx="82" cy="431" r="4" fill="#11101b"/>
+ <rect x="115" y="390" width="1027" height="105" rx="16" fill="#171722" stroke="#3c3658"/>
+ <rect x="115" y="390" width="5" height="105" rx="2" fill="#a78bfa"/>
+ <text x="145" y="421" class="label">INTERMEDIATE  /  CLASS 11 &amp; 12</text>
+ <text x="145" y="454" class="school">Shaheen Group of Institutions</text>
+ <text x="145" y="478" class="detail">Completed  ·  Malakpet, Hyderabad</text>
+ <rect x="1000" y="419" width="108" height="48" rx="10" fill="#28233a" stroke="#62558d"/>
+ <text x="1054" y="438" text-anchor="middle" font-size="11" letter-spacing="1.2" fill="#b9a9ff">SCORE</text>
+ <text x="1054" y="458" text-anchor="middle" font-size="19" font-weight="800" fill="#f0ebff">82.4%</text>
+ <!-- Secondary -->
+ <circle cx="82" cy="553" r="11" fill="#a78bfa"/><circle cx="82" cy="553" r="4" fill="#11101b"/>
+ <rect x="115" y="515" width="1027" height="105" rx="16" fill="#171722" stroke="#3c3658"/>
+ <rect x="115" y="515" width="5" height="105" rx="2" fill="#a78bfa"/>
+ <text x="145" y="546" class="label">SECONDARY SCHOOL  /  CLASS 10</text>
+ <text x="145" y="579" class="school">Little Nightingales High School</text>
+ <text x="145" y="603" class="detail">Completed  ·  Yakutpura, Hyderabad</text>
+ <rect x="1000" y="544" width="108" height="48" rx="10" fill="#28233a" stroke="#62558d"/>
+ <text x="1054" y="563" text-anchor="middle" font-size="11" letter-spacing="1.2" fill="#b9a9ff">SCORE</text>
+ <text x="1054" y="583" text-anchor="middle" font-size="19" font-weight="800" fill="#f0ebff">7.7 CGPA</text>
+ <text x="58" y="660" class="label">LEARN  <tspan fill="#39ff14">·</tspan>  BUILD  <tspan fill="#39ff14">·</tspan>  PROGRESS</text>
+ <text x="1142" y="660" text-anchor="end" font-size="12" fill="#68786f">JA / 02</text>
+</g>
+</svg>
