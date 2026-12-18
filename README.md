@@ -18,17 +18,11 @@
 
 ---
 
-## `01` / About Me
-
-|Profile Info | Details |
-|:---|:---|
-|  Name | **Jahangir Ali** |
-|  Academic Stage | 3rd Year / 5th Semester |
-|  Field | Data Engineering & Science |
-|  Career Goal | Aspiring Machine Learning Engineer |
-|  Passion | Transforming raw data into meaningful insights |
-|  Currently Learning | Python, SQL, Machine Learning, Data Pipelines |
-|  Mission | Building intelligent solutions that solve real-world problems |
+<p align="center">
+  <img src="assets/jahangir-about-me.svg"
+       alt="About Jahangir Ali"
+       width="880" />
+</p>
 
 ---
 
