@@ -26,13 +26,11 @@
 
 ---
 
-## `02` / Education
-
-| Institution | Program / Level | Score / Status | Location | Academic Details |
-|---|---|---|---|---|
-| **Nawab Shah Alam Khan College of Engineering & Technology** | B.E / B.Tech — Data Engineering & Science | Pursuing | Azampura, Hyderabad | 3rd Year, 6th Semester |
-| **Shaheen Group of Institutions** | Intermediate — Class 11 & 12 | **82.4%** | Malakpet, Hyderabad | Completed |
-| **Little Nightingales High School** | Secondary School — Class 10 | **7.7 CGPA** | Yakutpura, Hyderabad | Completed |
+<p align="center">
+  <img src="assets/jahangir-education.svg"
+       alt="Jahangir Ali - Education"
+       width="880" />
+</p>
 
 ---
 
