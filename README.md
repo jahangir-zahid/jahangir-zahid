@@ -12,10 +12,6 @@
   <img src="https://img.shields.io/badge/FOCUS-Data%20Science%20%26%20ML-0B3D22?style=for-the-badge&labelColor=0D1117" alt="Focus"/>
 </p>
 
-<p align="center">
-  <i>Building a strong foundation in data, discovering patterns, and learning to turn them into intelligent solutions.</i>
-</p>
-
 ---
 
 <p align="center">
