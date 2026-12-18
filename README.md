@@ -27,7 +27,7 @@
 ---
 
 <p align="center">
-  <img src="assets/jahangir-education.svg"
+  <img src="jahangir-education.svg"
        alt="Jahangir Ali - Education"
        width="880" />
 </p>
