@@ -14,7 +14,7 @@
 
 ---
 ## `01` / About Me
----
+
 
 <p align="center">
   <img src="jahangir-about-me.svg"
@@ -24,7 +24,7 @@
 
 ---
 ## `02` / Education
----
+
 
 <p align="center">
   <img src="jahangir-education.svg"
