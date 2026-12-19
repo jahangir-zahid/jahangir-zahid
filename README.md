@@ -13,6 +13,8 @@
 </p>
 
 ---
+## `01` / About Me
+---
 
 <p align="center">
   <img src="jahangir-about-me.svg"
@@ -20,6 +22,8 @@
        width="880" />
 </p>
 
+---
+## `02` / Education
 ---
 
 <p align="center">
