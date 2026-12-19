@@ -30,8 +30,6 @@
        width="880" />
 </p>
 
----
-
 ## `03` / Internship Experience
 
 ### TO-LET GLOBE — Data Analyst Intern
