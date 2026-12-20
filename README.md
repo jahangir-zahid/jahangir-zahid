@@ -103,8 +103,6 @@
   </picture>
 </p>
 
----
-
 ## `06` / Currently Working On
 
 -  Deepening my knowledge of **Data Pipelines & ETL workflows**.
