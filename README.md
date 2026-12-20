@@ -118,8 +118,6 @@
 -  I am open to collaborating on data projects, open-source work, and internship opportunities.
 -  Feel free to ask me about **Python, SQL, Power BI, Tableau, or Excel**.
 
----
-
 ## 08 / Let's Connect
 
 <p align="center">
