@@ -57,8 +57,6 @@
 - Visualized KPIs and metrics using **Power BI / Tableau**.
 - Documented findings and presented data-driven recommendations.
 
----
-
 ## `04` / Tech Stack & Tools
 
 <p>
