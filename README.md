@@ -111,8 +111,6 @@
 -  Improving my **Python** skills and strengthening my **SQL** knowledge.
 -  Building the skills needed to grow into a **Machine Learning Engineer**.
 
----
-
 ## `07` / Things You Should Know About Me
 
 -  I enjoy finding patterns in data and turning them into useful insights.
