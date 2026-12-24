@@ -22,7 +22,6 @@
 
 ## `02` / Education
 
-
 <p align="center">
   <img src="jahangir-education.svg"
        alt="Jahangir Ali - Education"
