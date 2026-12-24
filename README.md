@@ -14,7 +14,6 @@
 
 ## `01` / About Me
 
-
 <p align="center">
   <img src="jahangir-about-me.svg"
        alt="About Jahangir Ali"
