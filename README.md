@@ -148,7 +148,6 @@
   <sub>Explore My Projects</sub>
 </p>
 
-
 <h3 align="center">
   <i>"Data is the foundation. Intelligence is the destination." </i>
 </h3>
